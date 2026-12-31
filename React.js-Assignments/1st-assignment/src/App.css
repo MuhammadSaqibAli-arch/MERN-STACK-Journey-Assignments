@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #080f1b, #14202e);
+  min-height: 100vh;
+}
+
+.profile-container {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 650px;
+  background-color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+}
+
+.image-section {
+  background: linear-gradient(135deg, #0451f8, #6008f9);
+  padding: 35px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: contain;
+  border: 5px solid white;
+}
+
+.profile-content {
+  padding: 30px;
+  text-align: center;
+}
+
+.profile-name {
+  color: #1e293b;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.profile-title {
+  color: #2563eb;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.profile-bio {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.skills-section h2 {
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.skills-list li {
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 8px 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.skills-list li:hover {
+  background-color: #2563eb;
+  color: white;
+  transform: scale(1.08);
+}
+
+.footer {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 20px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .profile-content {
+    padding: 20px;
+  }
+
+  .profile-name {
+    font-size: 24px;
+  }
+
+  .profile-title {
+    font-size: 14px;
+  }
+
+  .profile-bio {
+    font-size: 14px;
+  }
+}
